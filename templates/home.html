@@ -1,0 +1,152 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - Real Estate Platform{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="bg-primary text-white py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">Find Your Dream Home</h1>
+                <p class="lead mb-4">Discover the perfect property with our advanced search and filtering tools. Browse thousands of listings from trusted agents.</p>
+                <a href="#" class="btn btn-light btn-lg">Search Properties</a>
+            </div>
+            <div class="col-lg-6">
+                <div class="text-center">
+                    <i class="fas fa-home fa-10x opacity-25"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Search Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="card shadow">
+            <div class="card-body">
+                <h3 class="card-title mb-4">Quick Property Search</h3>
+                <form class="row g-3">
+                    <div class="col-md-3">
+                        <input type="text" class="form-control" placeholder="City or Address">
+                    </div>
+                    <div class="col-md-2">
+                        <select class="form-control">
+                            <option>Property Type</option>
+                            <option>House</option>
+                            <option>Apartment</option>
+                            <option>Condo</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <select class="form-control">
+                            <option>Bedrooms</option>
+                            <option>1+</option>
+                            <option>2+</option>
+                            <option>3+</option>
+                            <option>4+</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <input type="number" class="form-control" placeholder="Max Price">
+                    </div>
+                    <div class="col-md-3">
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="fas fa-search me-2"></i>Search
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Why Choose Our Platform?</h2>
+            <p class="lead text-muted">We make finding your perfect property simple and efficient</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <div class="mb-3">
+                            <i class="fas fa-search fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="card-title">Advanced Search</h5>
+                        <p class="card-text">Filter properties by location, price, type, and features to find exactly what you're looking for.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <div class="mb-3">
+                            <i class="fas fa-heart fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="card-title">Save Favorites</h5>
+                        <p class="card-text">Create a personalized watchlist of properties you love and track price changes.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <div class="mb-3">
+                            <i class="fas fa-map-marker-alt fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="card-title">Interactive Maps</h5>
+                        <p class="card-text">Explore neighborhoods with our interactive map feature showing nearby amenities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-5 bg-primary text-white">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-3 mb-4">
+                <h3 class="display-4 fw-bold">1000+</h3>
+                <p class="lead">Active Listings</p>
+            </div>
+            <div class="col-md-3 mb-4">
+                <h3 class="display-4 fw-bold">500+</h3>
+                <p class="lead">Happy Clients</p>
+            </div>
+            <div class="col-md-3 mb-4">
+                <h3 class="display-4 fw-bold">50+</h3>
+                <p class="lead">Expert Agents</p>
+            </div>
+            <div class="col-md-3 mb-4">
+                <h3 class="display-4 fw-bold">25+</h3>
+                <p class="lead">Cities Covered</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-4">Ready to Find Your Dream Home?</h2>
+        <p class="lead mb-4">Join thousands of satisfied customers who found their perfect property with us.</p>
+        <div class="d-flex gap-3 justify-content-center">
+            <a href="#" class="btn btn-primary btn-lg">Browse Properties</a>
+            <a href="#" class="btn btn-outline-primary btn-lg">List Your Property</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+{% endblock %}

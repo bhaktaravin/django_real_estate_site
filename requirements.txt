@@ -1,0 +1,42 @@
+# Real Estate Platform Requirements
+
+# Core Django packages
+Django==4.2.7
+djangorestframework==3.14.0
+django-crispy-forms==2.0
+crispy-bootstrap5==0.7
+django-filter==23.3
+Pillow>=10.2.0
+
+# Database
+# psycopg2-binary==2.9.7  # For PostgreSQL in production - skip for now
+
+# Environment management
+python-decouple==3.8
+
+# Image processing
+# pillow-heif==0.13.0  # Skip for now due to compatibility
+
+# API documentation
+drf-yasg==1.21.7
+
+# Email
+django-anymail==10.2
+
+# Development tools
+django-debug-toolbar==4.2.0
+
+# Security
+django-cors-headers==4.3.1
+
+# Utilities
+python-slugify==8.0.1
+django-extensions==3.2.3
+
+# Testing
+coverage==7.3.2
+factory-boy==3.3.0
+
+# Production
+gunicorn==21.2.0
+whitenoise==6.6.0
